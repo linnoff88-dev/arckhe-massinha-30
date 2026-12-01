@@ -1,6 +1,6 @@
 # Massinha 30
 
-[![Massinha 30](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/)
+[![Massinha 30](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
