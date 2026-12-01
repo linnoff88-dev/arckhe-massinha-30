@@ -12,7 +12,7 @@ Tienes una idea para una historia, pero lograr que los personajes, la voz y las 
 
 https://linnoff88-dev.github.io/arckhe-/guia/es/
 
-Abre el proyecto en Codex y pide: “Usa skills/massinha-30/SKILL.md para crear una nueva historia de plastilina”. Lee [el flujo completo](skills/massinha-30/references/producao.md).
+Abre el proyecto en Codex y pide: “Usa skills/arckhe-massinha-30/SKILL.md para crear una nueva historia de plastilina”. Lee [el flujo completo](skills/arckhe-massinha-30/references/producao.md).
 
 Python 3.10+, FFmpeg/ffprobe con libass, CLI oficial de Kling autenticada y ElevenLabs configurado. El agente genera las imágenes con image_gen mediante su suscripción. La instalación no genera videos ni hace llamadas de pago.
 
@@ -20,7 +20,7 @@ Python 3.10+, FFmpeg/ffprobe con libass, CLI oficial de Kling autenticada y Elev
 git clone https://github.com/linnoff88-dev/massinha-30.git
 cd massinha-30
 python3 -m unittest discover -s tests -v
-python3 skills/massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out runs/retalhos
+python3 skills/arckhe-massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out runs/retalhos
 ```
 
 El ejemplo espera la aprobación explícita del guion. `voz` y `kling` solo envían solicitudes a los proveedores con `--enviar`. Las credenciales van en el entorno o en `--env-file`, nunca en el repositorio. Ningún modelo de video se ejecuta localmente.
@@ -34,4 +34,4 @@ El montaje exporta limpo.mp4 y final.mp4 (30 s, 720×1280, 30 fps, H.264/AAC), a
 ## Licencia
 
 MIT. No incluye licencias de música, fuentes, marcas ni las condiciones de los proveedores.
-🎬 [Ver la historia](https://linnoff88-dev.github.io/arckhe-/guia/es/#video) · [MP4](https://github.com/linnoff88-dev/massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
+🎬 [Ver la historia](https://linnoff88-dev.github.io/arckhe-/guia/es/#video) · [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)

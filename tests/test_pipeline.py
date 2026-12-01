@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from argparse import Namespace
 
-spec = importlib.util.spec_from_file_location("pipeline", Path(__file__).parents[1] / "skills/massinha-30/scripts/pipeline.py")
+spec = importlib.util.spec_from_file_location("pipeline", Path(__file__).parents[1] / "skills/arckhe-massinha-30/scripts/pipeline.py")
 m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 EXAMPLE = Path(__file__).parents[1] / "exemplos/retalhos.json"
 

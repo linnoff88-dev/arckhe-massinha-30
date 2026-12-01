@@ -1,8 +1,8 @@
 ï»¿# Massinha 30
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -18,7 +18,7 @@ VocêÂª tem uma ideia de histêÂ³ria, mas fazer os personagens, a voz e 
 
 https://linnoff88-dev.github.io/arckhe-/guia/
 
-Abra o projeto no Codex e peêÂ§a: ê¢â¬ÅUse skills/massinha-30/SKILL.md para criar uma nova histêÂ³ria de massinhaê¢â¬Â. Leia [o fluxo completo](skills/massinha-30/references/producao.md).
+Abra o projeto no Codex e peêÂ§a: ê¢â¬ÅUse skills/arckhe-massinha-30/SKILL.md para criar uma nova histêÂ³ria de massinhaê¢â¬Â. Leia [o fluxo completo](skills/arckhe-massinha-30/references/producao.md).
 
 Python 3.10+, FFmpeg/ffprobe com libass, CLI Kling oficial autenticada e ElevenLabs configurado. As imagens sêÂ£o geradas pelo agente com image_gen pela assinatura. A instalaêÂ§êÂ£o nêÂ£o gera vêÂ­deo nem faz chamada paga.
 
@@ -26,7 +26,7 @@ Python 3.10+, FFmpeg/ffprobe com libass, CLI Kling oficial autenticada e ElevenL
 git clone https://github.com/linnoff88-dev/massinha-30.git
 cd massinha-30
 python3 -m unittest discover -s tests -v
-python3 skills/massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out runs/retalhos
+python3 skills/arckhe-massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out runs/retalhos
 ```
 
 O exemplo espera aprovaêÂ§êÂ£o explêÂ­cita do roteiro. `voz` e `kling` sêÂ³ enviam a provedores com `--enviar`. Credenciais no ambiente ou `--env-file`, nunca no repositêÂ³rio. Nenhum modelo de vêÂ­deo roda localmente.
@@ -41,11 +41,11 @@ A montagem exporta limpo.mp4 e final.mp4 (30s, 720êâ1280, 30fps, H.264/A
 
 MIT. NêÂ£o inclui licenêÂ§as de mêÂºsica, fontes, marcas ou condiêÂ§êÂµes dos provedores.
 
-ê°Å¸Å½Â¬ [Assistir êÂ  histêÂ³ria](https://linnoff88-dev.github.io/arckhe-/guia/#video) êÂ· [MP4](https://github.com/linnoff88-dev/massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
+ê°Å¸Å½Â¬ [Assistir êÂ  histêÂ³ria](https://linnoff88-dev.github.io/arckhe-/guia/#video) êÂ· [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

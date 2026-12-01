@@ -5,8 +5,8 @@
 Python 3.10+, FFmpeg/ffprobe com libass, CLI Kling oficial autenticada e créditos, conta ElevenLabs com voz habilitada. Os comandos abaixo partem da raiz do repositório. Nenhum instala modelo de vídeo.
 
 ```
-python3 skills/massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out /caminho/retalhos
-python3 skills/massinha-30/scripts/pipeline.py aprovar /caminho/retalhos --evidencia "Resposta explícita do usuário"
+python3 skills/arckhe-massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out /caminho/retalhos
+python3 skills/arckhe-massinha-30/scripts/pipeline.py aprovar /caminho/retalhos --evidencia "Resposta explícita do usuário"
 ```
 
 Use o segundo comando apenas depois da resposta real. Se o roteiro mudar, a assinatura invalida a aprovaçêo. O roteiro de exemplo nêo é uma aprovaçêo.
@@ -19,7 +19,7 @@ Gere primeiro uma ficha de identidade com image_gen. Use-a como referência ao p
 
 ```
 kling who_am_i
-python3 skills/massinha-30/scripts/pipeline.py kling /caminho/retalhos --cena 1 --imagem /caminho/retalhos/01.png --enviar
+python3 skills/arckhe-massinha-30/scripts/pipeline.py kling /caminho/retalhos --cena 1 --imagem /caminho/retalhos/01.png --enviar
 kling query_tasks ID_DO_RECIBO
 ```
 
@@ -30,9 +30,9 @@ Repita para as seis cenas. O script usa `kling-video-v3_0_turbo`, 720p, 5s. Down
 ElevenLabs: https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps
 
 ```
-python3 skills/massinha-30/scripts/pipeline.py voz /caminho/retalhos --env-file /caminho/privado.env --enviar
-python3 skills/massinha-30/scripts/pipeline.py montar /caminho/retalhos --ritmo-voz --musica /caminho/trilha.mp3 --efeitos /caminho/efeitos.wav
-python3 skills/massinha-30/scripts/pipeline.py validar /caminho/retalhos/final.mp4
+python3 skills/arckhe-massinha-30/scripts/pipeline.py voz /caminho/retalhos --env-file /caminho/privado.env --enviar
+python3 skills/arckhe-massinha-30/scripts/pipeline.py montar /caminho/retalhos --ritmo-voz --musica /caminho/trilha.mp3 --efeitos /caminho/efeitos.wav
+python3 skills/arckhe-massinha-30/scripts/pipeline.py validar /caminho/retalhos/final.mp4
 ```
 
 Defina ELEVENLABS_API_KEY e ELEVENLABS_VOICE_ID no ambiente/arquivo privado. A chamada usa eleven_multilingual_v2 com alinhamento por caractere. Nêo publique respostas brutas que contenham dados de conta. Se a voz exceder 29,5s, montagem recusa: ajuste a interpretaçêo ou aprove texto mais curto; nêo acelere agressivamente. Legendagem usa o alinhamento real, agrupado em até cinco palavras/36 caracteres. Imagens sêo recortadas centralmente para 720×1280: confira o enquadramento antes.

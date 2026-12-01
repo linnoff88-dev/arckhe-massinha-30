@@ -12,7 +12,7 @@ You have a story idea, but getting the characters, voice, and scenes to work tog
 
 https://linnoff88-dev.github.io/arckhe-/guia/en/
 
-Open the project in Codex and ask: “Use skills/massinha-30/SKILL.md to create a new claymation story.” Read [the complete workflow](skills/massinha-30/references/producao.md).
+Open the project in Codex and ask: “Use skills/arckhe-massinha-30/SKILL.md to create a new claymation story.” Read [the complete workflow](skills/arckhe-massinha-30/references/producao.md).
 
 Python 3.10+, FFmpeg/ffprobe with libass, the official authenticated Kling CLI, and ElevenLabs configured. The agent generates images with image_gen through its subscription. Installation does not generate video or make paid calls.
 
@@ -20,7 +20,7 @@ Python 3.10+, FFmpeg/ffprobe with libass, the official authenticated Kling CLI, 
 git clone https://github.com/linnoff88-dev/massinha-30.git
 cd massinha-30
 python3 -m unittest discover -s tests -v
-python3 skills/massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out runs/retalhos
+python3 skills/arckhe-massinha-30/scripts/pipeline.py iniciar exemplos/retalhos.json --out runs/retalhos
 ```
 
 The example waits for explicit script approval. `voz` and `kling` send requests to providers only with `--enviar`. Credentials belong in the environment or `--env-file`, never in the repository. No video model runs locally.
@@ -34,4 +34,4 @@ Editing exports limpo.mp4 and final.mp4 (30s, 720×1280, 30fps, H.264/AAC), alon
 ## License
 
 MIT. Does not include music, font, or brand licenses, or provider terms.
-🎬 [Watch the story](https://linnoff88-dev.github.io/arckhe-/guia/en/#video) · [MP4](https://github.com/linnoff88-dev/massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
+🎬 [Watch the story](https://linnoff88-dev.github.io/arckhe-/guia/en/#video) · [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
