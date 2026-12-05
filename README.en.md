@@ -1,6 +1,6 @@
 # Massinha 30
 
-[![Massinha 30](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/en/)
+[![Massinha 30](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/)](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ You have a story idea, but getting the characters, voice, and scenes to work tog
 
 https://linnoff88-dev.github.io/arckhe-massinha-30/guia/en/
 
-Open the project in Codex and ask: “Use skills/arckhe-massinha-30/SKILL.md to create a new claymation story.” Read [the complete workflow](skills/arckhe-massinha-30/references/producao.md).
+Open the project in Codex and ask: “Use skills/arckhe-massinha-30/SKILL.md to create a new claymation story.” Read [the complete workflow](https://linnoff88-dev.github.io/arckhe-massinha-30/).
 
 Python 3.10+, FFmpeg/ffprobe with libass, the official authenticated Kling CLI, and ElevenLabs configured. The agent generates images with image_gen through its subscription. Installation does not generate video or make paid calls.
 

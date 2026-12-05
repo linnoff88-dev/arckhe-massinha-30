@@ -1,6 +1,6 @@
 # Massinha 30
 
-[![Massinha 30](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/es/)
+[![Massinha 30](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/)](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Tienes una idea para una historia, pero lograr que los personajes, la voz y las 
 
 https://linnoff88-dev.github.io/arckhe-massinha-30/guia/es/
 
-Abre el proyecto en Codex y pide: “Usa skills/arckhe-massinha-30/SKILL.md para crear una nueva historia de plastilina”. Lee [el flujo completo](skills/arckhe-massinha-30/references/producao.md).
+Abre el proyecto en Codex y pide: “Usa skills/arckhe-massinha-30/SKILL.md para crear una nueva historia de plastilina”. Lee [el flujo completo](https://linnoff88-dev.github.io/arckhe-massinha-30/).
 
 Python 3.10+, FFmpeg/ffprobe con libass, CLI oficial de Kling autenticada y ElevenLabs configurado. El agente genera las imágenes con image_gen mediante su suscripción. La instalación no genera videos ni hace llamadas de pago.
 

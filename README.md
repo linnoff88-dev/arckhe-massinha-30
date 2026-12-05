@@ -12,7 +12,7 @@ Você tem uma ideia de história, mas fazer os personagens, a voz e as cenas com
 
 https://linnoff88-dev.github.io/arckhe-massinha-30/guia/
 
-Abra o projeto no Codex e peça: “Use skills/arckhe-massinha-30/SKILL.md para criar uma nova história de massinha”. Leia [o fluxo completo](skills/arckhe-massinha-30/references/producao.md).
+Abra o projeto no Codex e peça: “Use skills/arckhe-massinha-30/SKILL.md para criar uma nova história de massinha”. Leia [o fluxo completo](https://linnoff88-dev.github.io/arckhe-massinha-30/).
 
 Python 3.10+, FFmpeg/ffprobe com libass, CLI Kling oficial autenticada e ElevenLabs configurado. As imagens são geradas pelo agente com image_gen pela assinatura. A instalação não gera vídeo nem faz chamada paga.
 
