@@ -34,4 +34,4 @@ El montaje exporta limpo.mp4 y final.mp4 (30 s, 720×1280, 30 fps, H.264/AAC), a
 ## Licencia
 
 MIT. No incluye licencias de música, fuentes, marcas ni las condiciones de los proveedores.
-🎬 [Ver la historia](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/es/#video/) · [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
+🎬 [Ver la historia](https://inematds.github.io/massinha-30/guia/es/#video/) · [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)

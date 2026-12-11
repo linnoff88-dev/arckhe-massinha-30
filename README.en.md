@@ -34,4 +34,4 @@ Editing exports limpo.mp4 and final.mp4 (30s, 720×1280, 30fps, H.264/AAC), alon
 ## License
 
 MIT. Does not include music, font, or brand licenses, or provider terms.
-🎬 [Watch the story](https://linnoff88-dev.github.io/arckhe-massinha-30/guia/en/#video/) · [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
+🎬 [Watch the story](https://inematds.github.io/massinha-30/guia/en/#video/) · [MP4](https://github.com/linnoff88-dev/arckhe-massinha-30/releases/download/demo-v1.1.0/massinha-30-retalhos.mp4)
